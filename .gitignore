@@ -1,0 +1,21 @@
+# Bobot model & checkpoint (terlalu besar untuk GitHub)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+outputs/checkpoint-*/
+lora_adapter/
+model_gguf/
+model_merged/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

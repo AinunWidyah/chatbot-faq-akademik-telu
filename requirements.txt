@@ -1,0 +1,6 @@
+# Untuk menjalankan UI lokal (deployment/app.py)
+gradio>=4.0
+requests
+
+# Training dijalankan di Google Colab; library di-install di dalam notebook:
+# unsloth, transformers, trl, peft, datasets, bitsandbytes, accelerate, matplotlib, pandas
